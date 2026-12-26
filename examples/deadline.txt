@@ -1,0 +1,5 @@
+# slots sectors start-zone initial-clear p(clear|clear) p(clear|cloud)
+3 1 0 10 5 3
+# ID zone open close visits priority
+deep 0 0 3 2 10
+flash 0 0 1 1 3

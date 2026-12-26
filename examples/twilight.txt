@@ -1,0 +1,8 @@
+# slots zones start p(clear) p(clear|clear) p(clear|cloud)
+10 3 0 5 8 2
+# target zone open close visits priority
+west 0 0 5 2 11
+cohort 1 1 8 2 22
+transient 2 3 7 1 18
+late 2 5 10 2 24
+calibrate 1 7 10 1 7
